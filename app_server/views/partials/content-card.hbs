@@ -1,0 +1,19 @@
+<wa-card
+  class="chc-card {{cardClass}}"
+  appearance="filled-outlined"
+  {{#if cardTitle}}with-header{{/if}}
+  {{#if mediaSrc}}with-media{{/if}}
+  {{#if footerHref}}with-footer{{/if}}
+>
+  {{#if mediaSrc}}
+    <div slot="media" class="main-img-frame">
+      <img class="chc-card-media main-img" src="{{mediaSrc}}" alt="{{mediaAlt}}">
+    </div>
+  {{/if}}
+
+  {{#if cardTitle}}
+    <h2 slot="header" class="chc-card-title">{{cardTitle}}</h2>
+  {{/if}}
+
+  {{> @partial-block}}
+</wa-card>
